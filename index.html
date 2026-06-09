@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHSO, C.A. — Propuestas de Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    [data-tab-content] { display: none; }
+    [data-tab-content].active { display: block; }
+  </style>
+</head>
+<body class="bg-[#F8F9FA] font-sans">
+
+  <!-- ============================================================ -->
+  <!-- SELECTOR DE PESTAÑAS (FIJO)                                  -->
+  <!-- ============================================================ -->
+  <div class="sticky top-0 z-50 bg-[#1A3B70] shadow-lg">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between px-4 py-3 gap-3">
+      <span class="text-sm font-bold text-[#B0B5B9] uppercase tracking-wider shrink-0">TECHSO, C.A. · Propuestas</span>
+      <nav class="flex gap-1 flex-wrap justify-center" role="tablist">
+        <button data-tab="1" class="tab-btn active bg-white text-[#1A3B70] shadow px-5 py-2.5 rounded-full text-sm font-semibold transition-colors" aria-selected="true">
+          Propuesta 1 · Corporativa
+        </button>
+        <button data-tab="2" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-colors text-[#B0B5B9] hover:bg-white/10" aria-selected="false">
+          Propuesta 2 · Dinámica
+        </button>
+        <button data-tab="3" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-colors text-[#B0B5B9] hover:bg-white/10" aria-selected="false">
+          Propuesta 3 · Conversión
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- TAB 1 — PROPUESTA CORPORATIVA (B2B Institucional)           -->
+  <!-- ============================================================ -->
+  <div data-tab-content="1" class="active">
+
+    <!-- Hero -->
+    <section class="bg-gradient-to-r from-[#1A3B70] to-[#1A1A1A] text-white">
+      <div class="max-w-6xl mx-auto px-6 py-24 md:py-32">
+        <p class="text-[#B0B5B9] text-sm uppercase tracking-[0.2em] mb-3">18 años de trayectoria</p>
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">Ingeniería y Confiabilidad<br>para la Industria Energética</h1>
+        <p class="text-lg text-[#B0B5B9]/80 max-w-xl mb-8">Servicios de mantenimiento, construcción y outsourcing de personal especializado. Somos el socio estratégico que su operación necesita en Punto Fijo y más allá.</p>
+        <a href="#contacto-corp" class="inline-block bg-white text-[#1A3B70] font-semibold px-8 py-3 rounded shadow hover:bg-[#F8F9FA] transition">Contáctenos</a>
+      </div>
+    </section>
+
+    <!-- Reseña Histórica -->
+    <section class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <p class="text-[#1A3B70] text-sm uppercase tracking-[0.15em] font-semibold mb-2">Reseña Histórica</p>
+            <h2 class="text-3xl font-bold text-[#1A1A1A] mb-6">18 años construyendo el futuro energético</h2>
+            <p class="text-gray-600 leading-relaxed mb-4">TECHSO, C.A. nació en Punto Fijo, Estado Falcón, corazón de la industria petrolera venezolana. Desde 2006, hemos acompañado a las principales refinerías y operadores del sector en sus proyectos más exigentes.</p>
+            <p class="text-gray-600 leading-relaxed mb-4">Nuestra evolución nos ha llevado a participar en proyectos emblemáticos como la Refinería Amuay-Cardón (Venezuela), Refinería Isla (Curazao) y Refinería de Cartagena (Colombia), consolidando una reputación de excelencia y cumplimiento.</p>
+            <p class="text-gray-600 leading-relaxed">Hoy, con más de 500 trabajadores especializados, seguimos expandiendo nuestras capacidades para enfrentar los desafíos del sector energético global.</p>
+          </div>
+          <div class="bg-[#B0B5B9]/30 aspect-[4/3] rounded-lg flex items-center justify-center text-[#B0B5B9] text-sm">
+            [Imagen: Sede TECHSO / Equipo directivo]
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="bg-[#F8F9FA]">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <p class="text-[#1A3B70] text-sm uppercase tracking-[0.15em] font-semibold mb-2 text-center">Servicios</p>
+        <h2 class="text-3xl font-bold text-[#1A1A1A] mb-12 text-center">Lo que hacemos</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Tarjeta: Mantenimiento y Construcción -->
+          <div class="bg-white rounded-lg shadow p-8 border-t-4 border-[#1A3B70]">
+            <div class="w-12 h-12 bg-[#1A3B70]/10 rounded-lg flex items-center justify-center mb-5 text-2xl">🔧</div>
+            <h3 class="text-xl font-bold text-[#1A1A1A] mb-3">Mantenimiento y Construcción</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Soldadura industrial y certificada (ASME, API)</li>
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Obras civiles e infraestructura industrial</li>
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Paradas de planta programadas y de emergencia</li>
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Montaje electromecánico de equipos</li>
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Mantenimiento preventivo y correctivo</li>
+            </ul>
+          </div>
+          <!-- Tarjeta: Outsourcing -->
+          <div class="bg-white rounded-lg shadow p-8 border-t-4 border-[#1A3B70]">
+            <div class="w-12 h-12 bg-[#1A3B70]/10 rounded-lg flex items-center justify-center mb-5 text-2xl">👥</div>
+            <h3 class="text-xl font-bold text-[#1A1A1A] mb-3">Outsourcing de Personal</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Soldadores calificados (6G, TIG, MIG)</li>
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Mecánicos, tuberos e instrumentistas</li>
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Supervisores y capatales con experiencia</li>
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Personal administrativo y logístico</li>
+              <li class="flex items-start gap-2"><span class="text-[#1A3B70] font-bold mt-0.5">•</span> Reclutamiento y selección especializada</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clientes / Experiencia -->
+    <section class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <p class="text-[#1A3B70] text-sm uppercase tracking-[0.15em] font-semibold mb-2 text-center">Experiencia</p>
+        <h2 class="text-3xl font-bold text-[#1A1A1A] mb-12 text-center">Proyectos que respaldan nuestra trayectoria</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-[#F8F9FA] rounded-lg p-6 text-center">
+            <div class="w-16 h-16 bg-[#1A3B70]/10 rounded-full flex items-center justify-center mx-auto mb-4 text-xl">🏭</div>
+            <h3 class="font-bold text-[#1A1A1A] mb-2">Refinería Amuay-Cardón</h3>
+            <p class="text-gray-600 text-sm">Venezuela — Servicios de mantenimiento y paradas de planta en una de las refinerías más grandes del mundo.</p>
+          </div>
+          <div class="bg-[#F8F9FA] rounded-lg p-6 text-center">
+            <div class="w-16 h-16 bg-[#1A3B70]/10 rounded-full flex items-center justify-center mx-auto mb-4 text-xl">🏝️</div>
+            <h3 class="font-bold text-[#1A1A1A] mb-2">Refinería Isla</h3>
+            <p class="text-gray-600 text-sm">Curazao — Outsourcing de personal especializado para proyectos de rehabilitación y mantenimiento mayor.</p>
+          </div>
+          <div class="bg-[#F8F9FA] rounded-lg p-6 text-center">
+            <div class="w-16 h-16 bg-[#1A3B70]/10 rounded-full flex items-center justify-center mx-auto mb-4 text-xl">🌎</div>
+            <h3 class="font-bold text-[#1A1A1A] mb-2">Refinería de Cartagena</h3>
+            <p class="text-gray-600 text-sm">Colombia — Ejecución de obras civiles y montaje electromecánico en instalaciones de Reficar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto Clásico -->
+    <section id="contacto-corp" class="bg-[#F8F9FA]">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <div class="max-w-2xl mx-auto">
+          <p class="text-[#1A3B70] text-sm uppercase tracking-[0.15em] font-semibold mb-2 text-center">Contacto</p>
+          <h2 class="text-3xl font-bold text-[#1A1A1A] mb-8 text-center">Hablemos de su próximo proyecto</h2>
+          <form class="bg-white rounded-lg shadow p-8 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Nombre</label>
+                <input type="text" class="w-full border border-gray-300 rounded px-4 py-2.5 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition" placeholder="Ing. Juan Pérez">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Empresa</label>
+                <input type="text" class="w-full border border-gray-300 rounded px-4 py-2.5 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition" placeholder="Su empresa">
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Correo electrónico</label>
+                <input type="email" class="w-full border border-gray-300 rounded px-4 py-2.5 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition" placeholder="correo@empresa.com">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Teléfono</label>
+                <input type="tel" class="w-full border border-gray-300 rounded px-4 py-2.5 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition" placeholder="+58 414-0000000">
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1">Mensaje</label>
+              <textarea rows="4" class="w-full border border-gray-300 rounded px-4 py-2.5 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition" placeholder="Describa su requerimiento..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-[#1A3B70] text-white font-semibold py-3 rounded hover:bg-[#1A3B70]/90 transition">Enviar mensaje</button>
+          </form>
+          <div class="text-center mt-8 text-gray-600 text-sm space-y-1">
+            <p><strong>Correo:</strong> info@techso.com.ve</p>
+            <p><strong>Teléfonos:</strong> 0414-8191425 / 0414-8126718</p>
+            <p class="text-[#B0B5B9] mt-2">Punto Fijo, Estado Falcón, Venezuela</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- TAB 2 — PROPUESTA DINÁMICA (Enfoque Visual)                 -->
+  <!-- ============================================================ -->
+
+  <div data-tab-content="2">
+
+    <!-- Hero Asimétrico — fondo oscuro + acentos silver -->
+    <section class="relative overflow-hidden bg-[#1A1A1A] text-white">
+      <div class="absolute inset-0 bg-gradient-to-br from-[#1A3B70]/90 to-[#1A1A1A]/95"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#B0B5B9]/20 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-32 -left-32 w-[30rem] h-[30rem] bg-[#1A3B70]/30 rounded-full blur-3xl"></div>
+      <div class="relative max-w-6xl mx-auto px-6 py-28 md:py-36">
+        <div class="max-w-2xl">
+          <span class="inline-block bg-white/10 backdrop-blur text-[#B0B5B9] text-xs font-bold uppercase tracking-[0.2em] px-4 py-1.5 rounded-full mb-6">+500 trabajadores en campo</span>
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">Movemos la energía<br>que mueve al mundo</h1>
+          <p class="text-lg text-[#B0B5B9]/80 leading-relaxed mb-8">Desde Punto Fijo hacia Venezuela, Curazao y Colombia. Somos el músculo operativo detrás de las refinerías más importantes del Caribe.</p>
+          <div class="flex gap-4 flex-wrap">
+            <a href="#contacto-din" class="bg-[#B0B5B9] hover:bg-[#B0B5B9]/80 text-[#1A1A1A] font-bold px-8 py-3.5 rounded-full transition shadow-lg shadow-[#B0B5B9]/20">Solicitar cotización</a>
+            <a href="#stats" class="border border-[#B0B5B9]/40 hover:bg-white/10 text-[#B0B5B9] font-semibold px-8 py-3.5 rounded-full transition backdrop-blur">Ver capacidades</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estadísticas Clave -->
+    <section id="stats" class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div class="p-6">
+            <div class="text-4xl md:text-5xl font-extrabold text-[#1A3B70] mb-2">18+</div>
+            <p class="text-[#1A1A1A]/70 font-medium">Años de experiencia</p>
+          </div>
+          <div class="p-6">
+            <div class="text-4xl md:text-5xl font-extrabold text-[#1A3B70] mb-2">500+</div>
+            <p class="text-[#1A1A1A]/70 font-medium">Trabajadores especializados</p>
+          </div>
+          <div class="p-6">
+            <div class="text-4xl md:text-5xl font-extrabold text-[#1A3B70] mb-2">3</div>
+            <p class="text-[#1A1A1A]/70 font-medium">Países con operaciones</p>
+          </div>
+          <div class="p-6">
+            <div class="text-4xl md:text-5xl font-extrabold text-[#1A3B70] mb-2">200+</div>
+            <p class="text-[#1A1A1A]/70 font-medium">Proyectos ejecutados</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios con íconos grandes — fondo oscuro, detalles silver -->
+    <section class="bg-[#1A1A1A]">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <p class="text-[#B0B5B9] text-sm uppercase tracking-[0.15em] font-semibold mb-2 text-center">Nuestros Servicios</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-14 text-center">Soluciones integrales para la industria</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="group bg-[#1A1A1A]/80 border border-[#B0B5B9]/20 rounded-2xl p-8 hover:border-[#B0B5B9]/50 transition-all">
+            <div class="text-5xl mb-5">⚙️</div>
+            <h3 class="text-2xl font-bold text-white mb-4">Mantenimiento &amp; Construcción</h3>
+            <p class="text-[#B0B5B9]/70 leading-relaxed mb-4">Ejecutamos soldadura certificada, obras civiles, paradas de planta y montaje electromecánico con los más altos estándares de seguridad industrial.</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-[#B0B5B9]/15 text-[#B0B5B9] text-xs font-semibold px-3 py-1 rounded-full">Soldadura ASME/API</span>
+              <span class="bg-[#B0B5B9]/15 text-[#B0B5B9] text-xs font-semibold px-3 py-1 rounded-full">Paradas de Planta</span>
+              <span class="bg-[#B0B5B9]/15 text-[#B0B5B9] text-xs font-semibold px-3 py-1 rounded-full">Obras Civiles</span>
+            </div>
+          </div>
+          <div class="group bg-[#1A1A1A]/80 border border-[#B0B5B9]/20 rounded-2xl p-8 hover:border-[#B0B5B9]/50 transition-all">
+            <div class="text-5xl mb-5">🧑‍🏭</div>
+            <h3 class="text-2xl font-bold text-white mb-4">Outsourcing Especializado</h3>
+            <p class="text-[#B0B5B9]/70 leading-relaxed mb-4">Suministramos personal calificado: soldadores, mecánicos, instrumentistas y supervisores listos para integrarse a su operación de inmediato.</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-[#B0B5B9]/15 text-[#B0B5B9] text-xs font-semibold px-3 py-1 rounded-full">Soldadores 6G</span>
+              <span class="bg-[#B0B5B9]/15 text-[#B0B5B9] text-xs font-semibold px-3 py-1 rounded-full">Mecánicos</span>
+              <span class="bg-[#B0B5B9]/15 text-[#B0B5B9] text-xs font-semibold px-3 py-1 rounded-full">Supervisores</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería de Proyectos -->
+    <section class="bg-[#F8F9FA]">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <p class="text-[#1A3B70] text-sm uppercase tracking-[0.15em] font-semibold mb-2 text-center">Galería</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1A1A1A] mb-12 text-center">Proyectos en ejecución</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div class="bg-[#B0B5B9]/40 aspect-video rounded-xl flex items-center justify-center text-[#1A1A1A]/50 text-sm relative overflow-hidden group">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1A1A1A]/70 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4"><span class="text-white font-semibold text-sm">Soldadura en Refinería Amuay</span></div>
+            <span class="absolute">[Img: Soldador trabajando]</span>
+          </div>
+          <div class="bg-[#B0B5B9]/40 aspect-video rounded-xl flex items-center justify-center text-[#1A1A1A]/50 text-sm relative overflow-hidden group">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1A1A1A]/70 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4"><span class="text-white font-semibold text-sm">Montaje electromecánico</span></div>
+            <span class="absolute">[Img: Equipo en planta]</span>
+          </div>
+          <div class="bg-[#B0B5B9]/40 aspect-video rounded-xl flex items-center justify-center text-[#1A1A1A]/50 text-sm relative overflow-hidden group">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1A1A1A]/70 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4"><span class="text-white font-semibold text-sm">Obra civil — Refinería Cartagena</span></div>
+            <span class="absolute">[Img: Obra civil]</span>
+          </div>
+          <div class="bg-[#B0B5B9]/40 aspect-video rounded-xl flex items-center justify-center text-[#1A1A1A]/50 text-sm relative overflow-hidden group">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1A1A1A]/70 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4"><span class="text-white font-semibold text-sm">Parada de planta programada</span></div>
+            <span class="absolute">[Img: Parada de planta]</span>
+          </div>
+          <div class="bg-[#B0B5B9]/40 aspect-video rounded-xl flex items-center justify-center text-[#1A1A1A]/50 text-sm relative overflow-hidden group">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1A1A1A]/70 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4"><span class="text-white font-semibold text-sm">Equipo TECHSO en campo</span></div>
+            <span class="absolute">[Img: Equipo TECHSO]</span>
+          </div>
+          <div class="bg-[#B0B5B9]/40 aspect-video rounded-xl flex items-center justify-center text-[#1A1A1A]/50 text-sm relative overflow-hidden group">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1A1A1A]/70 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4"><span class="text-white font-semibold text-sm">Refinería Isla — Curazao</span></div>
+            <span class="absolute">[Img: Refinería Isla]</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer de Contacto rápido — fondo oscuro -->
+    <section id="contacto-din" class="bg-[#1A1A1A] text-white">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">¿Listo para su próximo proyecto?</h2>
+            <p class="text-[#B0B5B9]/60 text-lg leading-relaxed mb-6">Nuestro equipo está preparado para escalar según sus necesidades. Contáctenos hoy y reciba una evaluación en menos de 48 horas.</p>
+            <div class="space-y-3 text-[#B0B5B9]">
+              <p class="flex items-center gap-3"><span class="text-[#B0B5B9] text-xl">✉️</span> info@techso.com.ve</p>
+              <p class="flex items-center gap-3"><span class="text-[#B0B5B9] text-xl">📞</span> 0414-8191425 / 0414-8126718</p>
+              <p class="flex items-center gap-3"><span class="text-[#B0B5B9] text-xl">📍</span> Punto Fijo, Estado Falcón, Venezuela</p>
+            </div>
+          </div>
+          <form class="bg-[#1A1A1A]/80 border border-[#B0B5B9]/20 rounded-2xl p-8 space-y-5">
+            <input type="text" placeholder="Nombre completo" class="w-full bg-[#1A1A1A] border border-[#B0B5B9]/30 rounded-lg px-4 py-3 text-white placeholder-[#B0B5B9]/50 focus:ring-2 focus:ring-[#B0B5B9] focus:border-[#B0B5B9] outline-none transition">
+            <input type="email" placeholder="Correo electrónico" class="w-full bg-[#1A1A1A] border border-[#B0B5B9]/30 rounded-lg px-4 py-3 text-white placeholder-[#B0B5B9]/50 focus:ring-2 focus:ring-[#B0B5B9] focus:border-[#B0B5B9] outline-none transition">
+            <textarea rows="3" placeholder="Cuéntenos sobre su necesidad..." class="w-full bg-[#1A1A1A] border border-[#B0B5B9]/30 rounded-lg px-4 py-3 text-white placeholder-[#B0B5B9]/50 focus:ring-2 focus:ring-[#B0B5B9] focus:border-[#B0B5B9] outline-none transition"></textarea>
+            <button type="submit" class="w-full bg-[#B0B5B9] hover:bg-[#B0B5B9]/80 text-[#1A1A1A] font-bold py-3 rounded-lg transition">Solicitar información</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- TAB 3 — PROPUESTA CONVERSIÓN (Acción Rápida)                -->
+  <!-- ============================================================ -->
+
+  <div data-tab-content="3">
+
+    <!-- Hero con formulario integrado — fondo blue corporativo -->
+    <section class="bg-[#1A3B70] text-white">
+      <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <span class="inline-block bg-white/15 backdrop-blur text-[#B0B5B9] text-xs font-bold uppercase tracking-[0.2em] px-4 py-1.5 rounded-full mb-4">Respuesta en 24 horas</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">Solucione su parada de planta hoy</h1>
+            <p class="text-lg text-[#B0B5B9]/80 leading-relaxed mb-4">Personal certificado disponible de inmediato. Soldadores, mecánicos, supervisores. Sin demoras, sin excusas.</p>
+            <ul class="space-y-2 text-white/90 mb-6">
+              <li class="flex items-center gap-2"><span class="text-[#B0B5B9] text-xl">✓</span> Más de 500 trabajadores listos para desplegar</li>
+              <li class="flex items-center gap-2"><span class="text-[#B0B5B9] text-xl">✓</span> 18 años de experiencia en refinerías</li>
+              <li class="flex items-center gap-2"><span class="text-[#B0B5B9] text-xl">✓</span> Operaciones en Venezuela, Curazao y Colombia</li>
+            </ul>
+          </div>
+          <!-- Formulario de conversión -->
+          <div class="bg-white text-[#1A1A1A] rounded-2xl p-8 shadow-2xl">
+            <h3 class="text-xl font-bold mb-1 text-[#1A1A1A]">Solicite su cotización</h3>
+            <p class="text-[#B0B5B9] text-sm mb-6">Complete el formulario y le contactaremos en menos de 24 horas.</p>
+            <form class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Nombre completo *</label>
+                <input type="text" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition" placeholder="Ing. Carlos Rodríguez">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Correo electrónico *</label>
+                <input type="email" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition" placeholder="correo@empresa.com">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Teléfono *</label>
+                <input type="tel" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition" placeholder="+58 414-0000000">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">¿Qué servicio necesita?</label>
+                <select class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#1A3B70] focus:border-[#1A3B70] outline-none transition bg-white">
+                  <option value="">Seleccione una opción</option>
+                  <option>Mantenimiento / Parada de Planta</option>
+                  <option>Outsourcing de Personal</option>
+                  <option>Obra Civil / Construcción</option>
+                  <option>Soldadura Industrial</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <button type="submit" class="w-full bg-[#1A3B70] hover:bg-[#1A3B70]/90 text-white font-bold py-3.5 rounded-lg transition text-lg shadow-lg shadow-[#1A3B70]/30">Solicitar cotización ahora →</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Confianza rápida -->
+    <section class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-16">
+        <p class="text-center text-[#B0B5B9] text-sm uppercase tracking-[0.15em] font-semibold mb-8">Han confiado en nosotros</p>
+        <div class="grid grid-cols-3 gap-8 items-center justify-items-center opacity-60">
+          <div class="bg-[#B0B5B9]/30 w-full max-w-[180px] aspect-[3/2] rounded flex items-center justify-center text-[#1A1A1A]/40 text-xs text-center p-2">[Logo: Refinería Amuay-Cardón]</div>
+          <div class="bg-[#B0B5B9]/30 w-full max-w-[180px] aspect-[3/2] rounded flex items-center justify-center text-[#1A1A1A]/40 text-xs text-center p-2">[Logo: Refinería Isla]</div>
+          <div class="bg-[#B0B5B9]/30 w-full max-w-[180px] aspect-[3/2] rounded flex items-center justify-center text-[#1A1A1A]/40 text-xs text-center p-2">[Logo: Reficar Cartagena]</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ¿Por qué TECHSO? -->
+    <section class="bg-[#F8F9FA]">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-[#1A1A1A] mb-4 text-center">¿Por qué TECHSO?</h2>
+        <p class="text-[#B0B5B9] text-center mb-12 max-w-xl mx-auto">Tres razones por las que las principales refinerías nos eligen.</p>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="text-center p-6">
+            <div class="text-4xl mb-4">⚡</div>
+            <h3 class="text-xl font-bold text-[#1A1A1A] mb-2">Respuesta inmediata</h3>
+            <p class="text-gray-600">Desplegamos equipos en tiempo récord. Sabemos que cada hora de parada cuesta dinero.</p>
+          </div>
+          <div class="text-center p-6">
+            <div class="text-4xl mb-4">🛡️</div>
+            <h3 class="text-xl font-bold text-[#1A1A1A] mb-2">Seguridad primero</h3>
+            <p class="text-gray-600">Protocolos de seguridad industrial certificados. Cero incidentes es nuestro estándar.</p>
+          </div>
+          <div class="text-center p-6">
+            <div class="text-4xl mb-4">🌎</div>
+            <h3 class="text-xl font-bold text-[#1A1A1A] mb-2">Cobertura regional</h3>
+            <p class="text-gray-600">Operamos en Venezuela, Curazao y Colombia. Donde nos necesite, ahí estamos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final — fondo oscuro -->
+    <section class="bg-[#1A1A1A] text-white">
+      <div class="max-w-4xl mx-auto px-6 py-20 text-center">
+        <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Encuentre el personal especializado que necesita</h2>
+        <p class="text-[#B0B5B9]/60 text-lg mb-10 max-w-2xl mx-auto">No deje que la falta de personal detenga su operación. TECHSO tiene el equipo listo para entrar en acción.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#" class="bg-[#1A3B70] hover:bg-[#1A3B70]/90 text-white font-bold px-10 py-4 rounded-full text-lg transition shadow-lg shadow-[#1A3B70]/30">Solicitar personal ahora</a>
+          <a href="#" class="border border-[#B0B5B9]/40 hover:bg-[#B0B5B9]/10 text-[#B0B5B9] font-semibold px-10 py-4 rounded-full text-lg transition">Llamar: 0414-8191425</a>
+        </div>
+        <p class="mt-8 text-[#B0B5B9]/50 text-sm">info@techso.com.ve | Punto Fijo, Estado Falcón, Venezuela</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- SCRIPT: Lógica de pestañas                                   -->
+  <!-- ============================================================ -->
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('[data-tab]');
+      const panels  = document.querySelectorAll('[data-tab-content]');
+
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-tab');
+
+          buttons.forEach(b => {
+            b.classList.remove('bg-white', 'text-[#1A3B70]', 'shadow');
+            b.classList.add('text-[#B0B5B9]');
+            b.setAttribute('aria-selected', 'false');
+          });
+
+          btn.classList.remove('text-[#B0B5B9]');
+          btn.classList.add('bg-white', 'text-[#1A3B70]', 'shadow');
+          btn.setAttribute('aria-selected', 'true');
+
+          panels.forEach(p => p.classList.remove('active'));
+          const activePanel = document.querySelector(`[data-tab-content="${target}"]`);
+          if (activePanel) activePanel.classList.add('active');
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

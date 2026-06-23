@@ -4,9 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TECHSO, C.A. — Servicios para la Industria Petrolera</title>
+  <link rel="icon" type="image/png" href="image/logo.png">
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-[#F8F9FA] font-sans">
+
+  <!-- Header / Logo -->
+  <header class="bg-white border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center gap-3">
+      <img src="image/logo.png" alt="TECHSO" class="h-12 md:h-14 w-auto">
+      <span class="hidden sm:inline text-[#1A3B70] font-semibold tracking-wide text-sm uppercase">TECHSO C.A. - Servicios para la Industria Petrolera</span>
+    </div>
+  </header>
 
   <!-- Hero -->
   <section class="bg-gradient-to-r from-[#1A3B70] to-[#1A1A1A] text-white">
@@ -177,41 +186,16 @@
   <!-- Contacto -->
   <section id="contacto-corp" class="bg-[#1A1A1A] text-white">
     <div class="max-w-6xl mx-auto px-6 py-20">
-      <div class="max-w-2xl mx-auto">
-        <p class="text-[#B0B5B9] text-sm uppercase tracking-[0.15em] font-semibold mb-2 text-center">Contacto</p>
-        <h2 class="text-3xl font-bold text-white mb-8 text-center">Hablemos de su próximo proyecto</h2>
-        <form id="contact-form" action="https://formspree.io/f/TU_FORM_ID" method="POST" class="bg-[#1A1A1A] border border-[#B0B5B9]/20 rounded-lg p-8 space-y-5">
-          <div class="grid sm:grid-cols-2 gap-5">
-            <div>
-              <label for="nombre" class="block text-sm font-medium text-[#B0B5B9] mb-1">Nombre</label>
-              <input id="nombre" type="text" name="nombre" required class="w-full bg-[#1A1A1A] border border-[#B0B5B9]/30 rounded px-4 py-2.5 text-white placeholder-[#B0B5B9]/50 focus:ring-2 focus:ring-white focus:border-white outline-none transition" placeholder="Su nombre">
-            </div>
-            <div>
-              <label for="empresa" class="block text-sm font-medium text-[#B0B5B9] mb-1">Empresa</label>
-              <input id="empresa" type="text" name="empresa" class="w-full bg-[#1A1A1A] border border-[#B0B5B9]/30 rounded px-4 py-2.5 text-white placeholder-[#B0B5B9]/50 focus:ring-2 focus:ring-white focus:border-white outline-none transition" placeholder="Su empresa">
-            </div>
-          </div>
-          <div class="grid sm:grid-cols-2 gap-5">
-            <div>
-              <label for="email" class="block text-sm font-medium text-[#B0B5B9] mb-1">Correo electrónico</label>
-              <input id="email" type="email" name="email" required class="w-full bg-[#1A1A1A] border border-[#B0B5B9]/30 rounded px-4 py-2.5 text-white placeholder-[#B0B5B9]/50 focus:ring-2 focus:ring-white focus:border-white outline-none transition" placeholder="correo@empresa.com">
-            </div>
-            <div>
-              <label for="telefono" class="block text-sm font-medium text-[#B0B5B9] mb-1">Teléfono</label>
-              <input id="telefono" type="tel" name="telefono" class="w-full bg-[#1A1A1A] border border-[#B0B5B9]/30 rounded px-4 py-2.5 text-white placeholder-[#B0B5B9]/50 focus:ring-2 focus:ring-white focus:border-white outline-none transition" placeholder="+58 414-0000000">
-            </div>
-          </div>
-          <div>
-            <label for="mensaje" class="block text-sm font-medium text-[#B0B5B9] mb-1">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" rows="4" required class="w-full bg-[#1A1A1A] border border-[#B0B5B9]/30 rounded px-4 py-2.5 text-white placeholder-[#B0B5B9]/50 focus:ring-2 focus:ring-white focus:border-white outline-none transition" placeholder="Describa su requerimiento..."></textarea>
-          </div>
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-          <input type="hidden" name="_subject" value="Nuevo contacto desde la web — TECHSO">
-          <button type="submit" class="w-full bg-white text-[#1A3B70] font-semibold py-3 rounded hover:bg-[#F8F9FA] transition">Enviar mensaje</button>
-          <p id="form-status" role="status" aria-live="polite" class="text-center text-sm mt-2 hidden"></p>
-        </form>
-        <div class="text-center mt-8 text-[#B0B5B9] text-sm space-y-1">
-          <p><strong class="text-white">Correo:</strong> info@techso.com.ve</p>
+      <div class="max-w-2xl mx-auto text-center">
+        <p class="text-[#B0B5B9] text-sm uppercase tracking-[0.15em] font-semibold mb-2">Contacto</p>
+        <h2 class="text-3xl font-bold text-white mb-4">Hablemos de su próximo proyecto</h2>
+        <p class="text-[#B0B5B9]/80 mb-10">Envíenos un correo y nuestro equipo le responderá a la brevedad.</p>
+        <a href="mailto:jrsotogo11@gmail.com?subject=Consulta%20desde%20la%20web%20%E2%80%94%20TECHSO&body=Estimado%20equipo%20TECHSO%2C%0A%0A" class="inline-flex items-center gap-2 bg-white text-[#1A3B70] font-semibold px-10 py-4 rounded shadow hover:bg-[#F8F9FA] transition text-lg">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+          Enviar correo
+        </a>
+        <div class="text-center mt-10 text-[#B0B5B9] text-sm space-y-1">
+          <p><strong class="text-white">Correo:</strong> jrsotogo11@gmail.com</p>
           <p><strong class="text-white">Teléfonos:</strong> 0414-8191425 / 0414-8126718</p>
           <p><strong class="text-white">Horario:</strong> Lunes a Viernes, 8:00 am a 5:00 pm</p>
           <p class="text-[#B0B5B9]/60 mt-2">Operaciones en Venezuela, Curazao y Colombia</p>
@@ -219,42 +203,6 @@
       </div>
     </div>
   </section>
-
-  <script>
-    (function () {
-      var form = document.getElementById('contact-form');
-      var status = document.getElementById('form-status');
-      if (!form) return;
-
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        status.classList.remove('hidden');
-        status.textContent = 'Enviando...';
-        status.className = 'text-center text-sm mt-2 text-[#B0B5B9]';
-
-        try {
-          var res = await fetch(form.action, {
-            method: 'POST',
-            body: new FormData(form),
-            headers: { 'Accept': 'application/json' }
-          });
-          if (res.ok) {
-            form.reset();
-            status.textContent = 'Mensaje enviado. Le contactaremos pronto.';
-            status.className = 'text-center text-sm mt-2 text-green-400';
-          } else {
-            var data = await res.json().catch(function () { return {}; });
-            var msg = (data && data.errors) ? data.errors.map(function (er) { return er.message; }).join(', ') : 'No se pudo enviar el mensaje.';
-            status.textContent = msg + ' Intente de nuevo o escribanos a info@techso.com.ve';
-            status.className = 'text-center text-sm mt-2 text-red-400';
-          }
-        } catch (err) {
-          status.textContent = 'Error de conexion. Verifique su internet e intente de nuevo.';
-          status.className = 'text-center text-sm mt-2 text-red-400';
-        }
-      });
-    })();
-  </script>
 
 </body>
 </html>
